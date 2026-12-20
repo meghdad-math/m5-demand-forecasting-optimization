@@ -96,16 +96,18 @@ Forecasting accuracy alone does not determine the best inventory decision. Effec
 ## Project Structure
 
     m5-demand-forecasting-optimization/
-    ├── README.md
-    ├── requirements.txt
-    ├── .gitignore
-    ├── data/
-    │   └── README.md
-    ├── notebooks/
-    │   └── M5_Forecasting_Inventory_Optimization.ipynb
-    ├── figures/
-    └── src/
-        └── README.md
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+│   └── README.md
+├── notebooks/
+│   └── M5_Forecasting_Inventory_Optimization.ipynb
+└── figures/
+    ├── 01_demand_pattern.png
+    ├── 02_forecasting_comparison.png
+    ├── 03_actual_vs_forecast.png
+    └── 04_inventory_optimization.png
 
 ## Dataset
 
